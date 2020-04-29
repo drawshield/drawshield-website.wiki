@@ -29,8 +29,9 @@ The various build steps are controlled from the supplied _rakefile_. The typical
 1. rake submit - download and format gallery submissions (DEVELOPMENT SYSTEM ONLY)
 2. rake update - run the subsidiary builds to generate some of the source files (DEVELOPMENT SYSTEM ONLY)
 2. git commit changes and push to github (DEVELOPMENT SYSTEM ONLY)
+2. (OPTIONAL - rake build and rake deploy can be run on the development system for local alpha testing)
 2. pull changes from github to server git repository
 3. rake build - run the Jekyll process to create the website files in _/var/www/test_
 4. rake deploy - copy changed files (only) from _var/www/test_ to _/var/www/html_
 
-Obviously, there can be a period of testing before the final deployment step.
+Obviously, there can be a period of user / beta testing before the final deployment step.
