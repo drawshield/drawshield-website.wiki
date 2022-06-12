@@ -119,6 +119,22 @@ If there is exactly one match, a string will be returned, the first line of whic
 
 If there is more than one match there will be a line of text for each match showing the location of each match within the catalog hierarchy.
 
+## Set a Challenge to Find the Blazon
+
+The API can randomly choose the image of a coat of arms for the user to attempt to re-create as closely as possible using DrawShield. (NOTE: It isn't always possible to do this, additionally all of the images are *external* to DrawShield so their continued existence is at the whim of their providers - if the image doens't exist just try another one). The API call is as follows:
+
+<pre>https://drawshield.net/api/challenge/{group}</pre>
+
+Where {group} is one of the following:
+
+* coadb - images used on the website coadb.com
+* publicarms - images from the book of public arms
+* wappenwiki - images from the wappenwiki site
+* wikipedia - images from wikipedia (guaranteed to be drawable in DrawShield)
+* all - random selection from any of the above
+
+The returned value is a string containing the url of the target image.
+
 
 
 ## Future Developments
