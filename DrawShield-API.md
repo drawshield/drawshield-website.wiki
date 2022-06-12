@@ -92,6 +92,35 @@ Search everything for something like "abbased":
 
 <pre>https://drawshield.net/api/define/abbased</pre>
 
+## Gallery Image of the Day
+
+An automated process randomly selects an image from the gallery of submissions to be the "Gallery Image of the Day". The API allows access to this image in various formats:
+
+<pre>https://drawshield.net/api/giotd/{FORMAT}</pre>
+
+Where {format} is one of:
+
+* src - the URL of the image as text
+* img - the absolute path to the image (of little use externally)
+* href - the URL of the gallery page as text
+* html - some HTML containing the image, the date and the gallery reference number
+
+## Search the Catalog of Charges and Other Elements
+
+The API allows the searching of a (reasonably complete) catalog of available charges, ordinaries and other elements:
+
+<pre>https://drawshield.net/api/catalog/{item}</pre>
+
+By default, the search is for exact matches only. If the {item} string contains an asterisk (*) anywhere in it then the search will match any item that _contains_ the string (up to 10 matches). 
+
+If there is no match the string "Sorry, nothing found in catalog" is returned.
+
+If there is exactly one match, a string will be returned, the first line of which will be the URL to an image in the catalog. The second line, if present, will be a list of the features available for a charge.
+
+If there is more than one match there will be a line of text for each match showing the location of each match within the catalog hierarchy.
+
+
+
 ## Future Developments
 
 It is hoped to add further API calls in the future. Please get in touch if you have any suggestions for new calls, or for improvements and fixes to the existing calls.
